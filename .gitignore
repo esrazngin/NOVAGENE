@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# VS Code
+.vscode/
+
+# Python cache
+__pycache__/
+*/__pycache__/
+*.pyc
+
+# Local cache
+data/cache/
+
+# Large local data
+data/drug_databases/lincs_raw/
+data/drug_databases/lincs_signatures.csv
+
+# Generated outputs
+results/final_ranked.csv
+results/ranked_drugs.csv
+results/llm_summary.json

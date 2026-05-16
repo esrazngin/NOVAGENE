@@ -1,0 +1,7 @@
+gene,Sample_01_Tumor,Sample_02_Tumor,Sample_03_Normal
+BRCA1,100,110,10
+TP53,50,45,5
+EGFR,10,12,200
+MYC,500,480,20
+ESR1,300,310,15
+ERBB2,400,410,20

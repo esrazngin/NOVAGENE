@@ -1,0 +1,4 @@
+drug_name,gene,effect
+Tamoxifen,ESR1,down
+Lapatinib,ERBB2,down
+Bad_Drug_X,EGFR,down
